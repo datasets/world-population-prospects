@@ -1,0 +1,299 @@
+loc_id,location,loc_type,is_aggregate,iso3,iso2,sdmx_code,parent_id
+900,World,World,true,,,1,
+1834,Sub-Saharan Africa,SDG region,true,,,202,1828
+1833,Northern Africa and Western Asia,SDG region,true,,,747,1828
+1831,Central and Southern Asia,SDG region,true,,,62,1828
+1832,Eastern and South-Eastern Asia,SDG region,true,,,753,1828
+1830,Latin America and the Caribbean,SDG region,true,,,419,1828
+1835,Oceania (excluding Australia and New Zealand),SDG region,true,,,543,1828
+1836,Australia/New Zealand,SDG region,true,,,53,1828
+1829,Europe and Northern America,SDG region,true,,,513,1828
+5502,"Europe, Northern America, Australia, and New Zealand",SDG region,true,,,777,1828
+901,More developed regions,Development group,true,,,514,1803
+902,Less developed regions,Development group,true,,,515,1803
+941,Least developed countries,Development group,true,,,199,902
+934,"Less developed regions, excluding least developed countries",Development group,true,,,,902
+948,"Less developed regions, excluding China",Development group,true,,,,1803
+1636,Land-locked Developing Countries (LLDC),Development group,true,,,432,1803
+2087,LLDC: Africa,Special other,true,,,,1636
+2088,LLDC: Asia,Special other,true,,,,1636
+2089,LLDC: Europe,Special other,true,,,,1636
+2090,LLDC: Latin America,Special other,true,,,,1636
+1637,Small Island Developing States (SIDS),Development group,true,,,722,1803
+2091,SIDS Caribbean,Special other,true,,,,1637
+2092,SIDS Pacific,Special other,true,,,,1637
+2093,"SIDS Atlantic, Indian Ocean and South China Sea (AIS)",Special other,true,,,,1637
+5503,High-and-upper-middle-income countries,Income group,true,,,,1802
+5504,Low-and-Lower-middle-income countries,Income group,true,,,,1802
+1503,High-income countries,Income group,true,,,910,1802
+1859,Low-and-middle-income countries,Income group,true,,,913,1802
+1517,Middle-income countries,Income group,true,,,,1859
+1502,Upper-middle-income countries,Income group,true,,,914,1517
+1501,Lower-middle-income countries,Income group,true,,,912,1517
+1500,Low-income countries,Income group,true,,,911,1859
+1518,No income group available,Income group,true,,,,1802
+903,Africa,Geographic region,true,,,2,1840
+910,Eastern Africa,Subregion,true,,,14,903
+108,Burundi,Country/Area,false,BDI,BI,108,910
+174,Comoros,Country/Area,false,COM,KM,174,910
+262,Djibouti,Country/Area,false,DJI,DJ,262,910
+232,Eritrea,Country/Area,false,ERI,ER,232,910
+231,Ethiopia,Country/Area,false,ETH,ET,231,910
+404,Kenya,Country/Area,false,KEN,KE,404,910
+450,Madagascar,Country/Area,false,MDG,MG,450,910
+454,Malawi,Country/Area,false,MWI,MW,454,910
+480,Mauritius,Country/Area,false,MUS,MU,480,910
+175,Mayotte,Country/Area,false,MYT,YT,175,910
+508,Mozambique,Country/Area,false,MOZ,MZ,508,910
+638,Réunion,Country/Area,false,REU,RE,638,910
+646,Rwanda,Country/Area,false,RWA,RW,646,910
+690,Seychelles,Country/Area,false,SYC,SC,690,910
+706,Somalia,Country/Area,false,SOM,SO,706,910
+728,South Sudan,Country/Area,false,SSD,SS,728,910
+800,Uganda,Country/Area,false,UGA,UG,800,910
+834,United Republic of Tanzania,Country/Area,false,TZA,TZ,834,910
+894,Zambia,Country/Area,false,ZMB,ZM,894,910
+716,Zimbabwe,Country/Area,false,ZWE,ZW,716,910
+911,Middle Africa,Subregion,true,,,17,903
+24,Angola,Country/Area,false,AGO,AO,24,911
+120,Cameroon,Country/Area,false,CMR,CM,120,911
+140,Central African Republic,Country/Area,false,CAF,CF,140,911
+148,Chad,Country/Area,false,TCD,TD,148,911
+178,Congo,Country/Area,false,COG,CG,178,911
+180,Democratic Republic of the Congo,Country/Area,false,COD,CD,180,911
+226,Equatorial Guinea,Country/Area,false,GNQ,GQ,226,911
+266,Gabon,Country/Area,false,GAB,GA,266,911
+678,Sao Tome and Principe,Country/Area,false,STP,ST,678,911
+912,Northern Africa,Subregion,true,,,15,903
+12,Algeria,Country/Area,false,DZA,DZ,12,912
+818,Egypt,Country/Area,false,EGY,EG,818,912
+434,Libya,Country/Area,false,LBY,LY,434,912
+504,Morocco,Country/Area,false,MAR,MA,504,912
+729,Sudan,Country/Area,false,SDN,SD,729,912
+788,Tunisia,Country/Area,false,TUN,TN,788,912
+732,Western Sahara,Country/Area,false,ESH,EH,732,912
+913,Southern Africa,Subregion,true,,,18,903
+72,Botswana,Country/Area,false,BWA,BW,72,913
+748,Eswatini,Country/Area,false,SWZ,SZ,748,913
+426,Lesotho,Country/Area,false,LSO,LS,426,913
+516,Namibia,Country/Area,false,NAM,NA,516,913
+710,South Africa,Country/Area,false,ZAF,ZA,710,913
+914,Western Africa,Subregion,true,,,11,903
+204,Benin,Country/Area,false,BEN,BJ,204,914
+854,Burkina Faso,Country/Area,false,BFA,BF,854,914
+132,Cabo Verde,Country/Area,false,CPV,CV,132,914
+384,Côte d'Ivoire,Country/Area,false,CIV,CI,384,914
+270,Gambia,Country/Area,false,GMB,GM,270,914
+288,Ghana,Country/Area,false,GHA,GH,288,914
+324,Guinea,Country/Area,false,GIN,GN,324,914
+624,Guinea-Bissau,Country/Area,false,GNB,GW,624,914
+430,Liberia,Country/Area,false,LBR,LR,430,914
+466,Mali,Country/Area,false,MLI,ML,466,914
+478,Mauritania,Country/Area,false,MRT,MR,478,914
+562,Niger,Country/Area,false,NER,NE,562,914
+566,Nigeria,Country/Area,false,NGA,NG,566,914
+654,Saint Helena,Country/Area,false,SHN,SH,654,914
+686,Senegal,Country/Area,false,SEN,SN,686,914
+694,Sierra Leone,Country/Area,false,SLE,SL,694,914
+768,Togo,Country/Area,false,TGO,TG,768,914
+935,Asia,Geographic region,true,,,142,1840
+5500,Central Asia,Subregion,true,,,143,935
+398,Kazakhstan,Country/Area,false,KAZ,KZ,398,5500
+417,Kyrgyzstan,Country/Area,false,KGZ,KG,417,5500
+762,Tajikistan,Country/Area,false,TJK,TJ,762,5500
+795,Turkmenistan,Country/Area,false,TKM,TM,795,5500
+860,Uzbekistan,Country/Area,false,UZB,UZ,860,5500
+906,Eastern Asia,Subregion,true,,,30,935
+156,China,Country/Area,false,CHN,CN,156,906
+344,"China, Hong Kong SAR",Country/Area,false,HKG,HK,344,906
+446,"China, Macao SAR",Country/Area,false,MAC,MO,446,906
+158,"China, Taiwan Province of China",Country/Area,false,TWN,TW,158,906
+408,Dem. People's Republic of Korea,Country/Area,false,PRK,KP,408,906
+392,Japan,Country/Area,false,JPN,JP,392,906
+496,Mongolia,Country/Area,false,MNG,MN,496,906
+410,Republic of Korea,Country/Area,false,KOR,KR,410,906
+5501,Southern Asia,Subregion,true,,,34,935
+4,Afghanistan,Country/Area,false,AFG,AF,4,5501
+50,Bangladesh,Country/Area,false,BGD,BD,50,5501
+64,Bhutan,Country/Area,false,BTN,BT,64,5501
+356,India,Country/Area,false,IND,IN,356,5501
+364,Iran (Islamic Republic of),Country/Area,false,IRN,IR,364,5501
+462,Maldives,Country/Area,false,MDV,MV,462,5501
+524,Nepal,Country/Area,false,NPL,NP,524,5501
+586,Pakistan,Country/Area,false,PAK,PK,586,5501
+144,Sri Lanka,Country/Area,false,LKA,LK,144,5501
+920,South-Eastern Asia,Subregion,true,,,35,935
+96,Brunei Darussalam,Country/Area,false,BRN,BN,96,920
+116,Cambodia,Country/Area,false,KHM,KH,116,920
+360,Indonesia,Country/Area,false,IDN,ID,360,920
+418,Lao People's Democratic Republic,Country/Area,false,LAO,LA,418,920
+458,Malaysia,Country/Area,false,MYS,MY,458,920
+104,Myanmar,Country/Area,false,MMR,MM,104,920
+608,Philippines,Country/Area,false,PHL,PH,608,920
+702,Singapore,Country/Area,false,SGP,SG,702,920
+764,Thailand,Country/Area,false,THA,TH,764,920
+626,Timor-Leste,Country/Area,false,TLS,TL,626,920
+704,Viet Nam,Country/Area,false,VNM,VN,704,920
+922,Western Asia,Subregion,true,,,145,935
+51,Armenia,Country/Area,false,ARM,AM,51,922
+31,Azerbaijan,Country/Area,false,AZE,AZ,31,922
+48,Bahrain,Country/Area,false,BHR,BH,48,922
+196,Cyprus,Country/Area,false,CYP,CY,196,922
+268,Georgia,Country/Area,false,GEO,GE,268,922
+368,Iraq,Country/Area,false,IRQ,IQ,368,922
+376,Israel,Country/Area,false,ISR,IL,376,922
+400,Jordan,Country/Area,false,JOR,JO,400,922
+414,Kuwait,Country/Area,false,KWT,KW,414,922
+422,Lebanon,Country/Area,false,LBN,LB,422,922
+512,Oman,Country/Area,false,OMN,OM,512,922
+634,Qatar,Country/Area,false,QAT,QA,634,922
+682,Saudi Arabia,Country/Area,false,SAU,SA,682,922
+275,State of Palestine,Country/Area,false,PSE,PS,275,922
+760,Syrian Arab Republic,Country/Area,false,SYR,SY,760,922
+792,Türkiye,Country/Area,false,TUR,TR,792,922
+784,United Arab Emirates,Country/Area,false,ARE,AE,784,922
+887,Yemen,Country/Area,false,YEM,YE,887,922
+908,Europe,Geographic region,true,,,150,1840
+923,Eastern Europe,Subregion,true,,,151,908
+112,Belarus,Country/Area,false,BLR,BY,112,923
+100,Bulgaria,Country/Area,false,BGR,BG,100,923
+203,Czechia,Country/Area,false,CZE,CZ,203,923
+348,Hungary,Country/Area,false,HUN,HU,348,923
+616,Poland,Country/Area,false,POL,PL,616,923
+498,Republic of Moldova,Country/Area,false,MDA,MD,498,923
+642,Romania,Country/Area,false,ROU,RO,642,923
+643,Russian Federation,Country/Area,false,RUS,RU,643,923
+703,Slovakia,Country/Area,false,SVK,SK,703,923
+804,Ukraine,Country/Area,false,UKR,UA,804,923
+924,Northern Europe,Subregion,true,,,154,908
+208,Denmark,Country/Area,false,DNK,DK,208,924
+233,Estonia,Country/Area,false,EST,EE,233,924
+234,Faroe Islands,Country/Area,false,FRO,FO,234,924
+246,Finland,Country/Area,false,FIN,FI,246,924
+831,Guernsey,Country/Area,false,GGY,GG,831,924
+352,Iceland,Country/Area,false,ISL,IS,352,924
+372,Ireland,Country/Area,false,IRL,IE,372,924
+833,Isle of Man,Country/Area,false,IMN,IM,833,924
+832,Jersey,Country/Area,false,JEY,JE,832,924
+428,Latvia,Country/Area,false,LVA,LV,428,924
+440,Lithuania,Country/Area,false,LTU,LT,440,924
+578,Norway,Country/Area,false,NOR,NO,578,924
+752,Sweden,Country/Area,false,SWE,SE,752,924
+826,United Kingdom,Country/Area,false,GBR,GB,826,924
+925,Southern Europe,Subregion,true,,,39,908
+8,Albania,Country/Area,false,ALB,AL,8,925
+20,Andorra,Country/Area,false,AND,AD,20,925
+70,Bosnia and Herzegovina,Country/Area,false,BIH,BA,70,925
+191,Croatia,Country/Area,false,HRV,HR,191,925
+292,Gibraltar,Country/Area,false,GIB,GI,292,925
+300,Greece,Country/Area,false,GRC,GR,300,925
+336,Holy See,Country/Area,false,VAT,VA,336,925
+380,Italy,Country/Area,false,ITA,IT,380,925
+412,Kosovo (under UNSC res. 1244),Country/Area,false,XKX,XK,412,925
+470,Malta,Country/Area,false,MLT,MT,470,925
+499,Montenegro,Country/Area,false,MNE,ME,499,925
+807,North Macedonia,Country/Area,false,MKD,MK,807,925
+620,Portugal,Country/Area,false,PRT,PT,620,925
+674,San Marino,Country/Area,false,SMR,SM,674,925
+688,Serbia,Country/Area,false,SRB,RS,688,925
+705,Slovenia,Country/Area,false,SVN,SI,705,925
+724,Spain,Country/Area,false,ESP,ES,724,925
+926,Western Europe,Subregion,true,,,155,908
+40,Austria,Country/Area,false,AUT,AT,40,926
+56,Belgium,Country/Area,false,BEL,BE,56,926
+250,France,Country/Area,false,FRA,FR,250,926
+276,Germany,Country/Area,false,DEU,DE,276,926
+438,Liechtenstein,Country/Area,false,LIE,LI,438,926
+442,Luxembourg,Country/Area,false,LUX,LU,442,926
+492,Monaco,Country/Area,false,MCO,MC,492,926
+528,Netherlands,Country/Area,false,NLD,NL,528,926
+756,Switzerland,Country/Area,false,CHE,CH,756,926
+5505,Americas,Geographic region,true,,,19,1840
+904,Latin America and the Caribbean,Geographic region,true,,,419,5505
+915,Caribbean,Subregion,true,,,29,904
+660,Anguilla,Country/Area,false,AIA,AI,660,915
+28,Antigua and Barbuda,Country/Area,false,ATG,AG,28,915
+533,Aruba,Country/Area,false,ABW,AW,533,915
+44,Bahamas,Country/Area,false,BHS,BS,44,915
+52,Barbados,Country/Area,false,BRB,BB,52,915
+535,"Bonaire, Sint Eustatius and Saba",Country/Area,false,BES,BQ,535,915
+92,British Virgin Islands,Country/Area,false,VGB,VG,92,915
+136,Cayman Islands,Country/Area,false,CYM,KY,136,915
+192,Cuba,Country/Area,false,CUB,CU,192,915
+531,Curaçao,Country/Area,false,CUW,CW,531,915
+212,Dominica,Country/Area,false,DMA,DM,212,915
+214,Dominican Republic,Country/Area,false,DOM,DO,214,915
+308,Grenada,Country/Area,false,GRD,GD,308,915
+312,Guadeloupe,Country/Area,false,GLP,GP,312,915
+332,Haiti,Country/Area,false,HTI,HT,332,915
+388,Jamaica,Country/Area,false,JAM,JM,388,915
+474,Martinique,Country/Area,false,MTQ,MQ,474,915
+500,Montserrat,Country/Area,false,MSR,MS,500,915
+630,Puerto Rico,Country/Area,false,PRI,PR,630,915
+652,Saint Barthélemy,Country/Area,false,BLM,BL,652,915
+659,Saint Kitts and Nevis,Country/Area,false,KNA,KN,659,915
+662,Saint Lucia,Country/Area,false,LCA,LC,662,915
+663,Saint Martin (French part),Country/Area,false,MAF,MF,663,915
+670,Saint Vincent and the Grenadines,Country/Area,false,VCT,VC,670,915
+534,Sint Maarten (Dutch part),Country/Area,false,SXM,SX,534,915
+780,Trinidad and Tobago,Country/Area,false,TTO,TT,780,915
+796,Turks and Caicos Islands,Country/Area,false,TCA,TC,796,915
+850,United States Virgin Islands,Country/Area,false,VIR,VI,850,915
+916,Central America,Subregion,true,,,13,904
+84,Belize,Country/Area,false,BLZ,BZ,84,916
+188,Costa Rica,Country/Area,false,CRI,CR,188,916
+222,El Salvador,Country/Area,false,SLV,SV,222,916
+320,Guatemala,Country/Area,false,GTM,GT,320,916
+340,Honduras,Country/Area,false,HND,HN,340,916
+484,Mexico,Country/Area,false,MEX,MX,484,916
+558,Nicaragua,Country/Area,false,NIC,NI,558,916
+591,Panama,Country/Area,false,PAN,PA,591,916
+931,South America,Subregion,true,,,5,904
+32,Argentina,Country/Area,false,ARG,AR,32,931
+68,Bolivia (Plurinational State of),Country/Area,false,BOL,BO,68,931
+76,Brazil,Country/Area,false,BRA,BR,76,931
+152,Chile,Country/Area,false,CHL,CL,152,931
+170,Colombia,Country/Area,false,COL,CO,170,931
+218,Ecuador,Country/Area,false,ECU,EC,218,931
+238,Falkland Islands (Malvinas),Country/Area,false,FLK,FK,238,931
+254,French Guiana,Country/Area,false,GUF,GF,254,931
+328,Guyana,Country/Area,false,GUY,GY,328,931
+600,Paraguay,Country/Area,false,PRY,PY,600,931
+604,Peru,Country/Area,false,PER,PE,604,931
+740,Suriname,Country/Area,false,SUR,SR,740,931
+858,Uruguay,Country/Area,false,URY,UY,858,931
+862,Venezuela (Bolivarian Republic of),Country/Area,false,VEN,VE,862,931
+905,Northern America,Geographic region,true,,,21,5505
+60,Bermuda,Country/Area,false,BMU,BM,60,918
+124,Canada,Country/Area,false,CAN,CA,124,918
+304,Greenland,Country/Area,false,GRL,GL,304,918
+666,Saint Pierre and Miquelon,Country/Area,false,SPM,PM,666,918
+840,United States of America,Country/Area,false,USA,US,840,918
+909,Oceania,Geographic region,true,,,9,1840
+927,Australia/New Zealand,Subregion,true,,,53,909
+36,Australia,Country/Area,false,AUS,AU,36,927
+554,New Zealand,Country/Area,false,NZL,NZ,554,927
+928,Melanesia,Subregion,true,,,54,909
+242,Fiji,Country/Area,false,FJI,FJ,242,928
+540,New Caledonia,Country/Area,false,NCL,NC,540,928
+598,Papua New Guinea,Country/Area,false,PNG,PG,598,928
+90,Solomon Islands,Country/Area,false,SLB,SB,90,928
+548,Vanuatu,Country/Area,false,VUT,VU,548,928
+954,Micronesia,Subregion,true,,,57,909
+316,Guam,Country/Area,false,GUM,GU,316,954
+296,Kiribati,Country/Area,false,KIR,KI,296,954
+584,Marshall Islands,Country/Area,false,MHL,MH,584,954
+583,Micronesia (Fed. States of),Country/Area,false,FSM,FM,583,954
+520,Nauru,Country/Area,false,NRU,NR,520,954
+580,Northern Mariana Islands,Country/Area,false,MNP,MP,580,954
+585,Palau,Country/Area,false,PLW,PW,585,954
+957,Polynesia,Subregion,true,,,61,909
+16,American Samoa,Country/Area,false,ASM,AS,16,957
+184,Cook Islands,Country/Area,false,COK,CK,184,957
+258,French Polynesia,Country/Area,false,PYF,PF,258,957
+570,Niue,Country/Area,false,NIU,NU,570,957
+882,Samoa,Country/Area,false,WSM,WS,882,957
+772,Tokelau,Country/Area,false,TKL,TK,772,957
+776,Tonga,Country/Area,false,TON,TO,776,957
+798,Tuvalu,Country/Area,false,TUV,TV,798,957
+876,Wallis and Futuna Islands,Country/Area,false,WLF,WF,876,957

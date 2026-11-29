@@ -39,10 +39,10 @@
       "encoding": "utf-8",
       "schema": {
         "fields": [
-          { "name": "loc_id", "type": "integer", "description": "UN location code (LocID); for countries and areas it equals the ISO 3166-1 numeric code. World is 900. See locations.csv." },
-          { "name": "iso3", "type": "string", "description": "ISO 3166-1 alpha-3 code for countries and areas; empty for the world and aggregates." },
+          { "name": "loc_id", "type": "integer", "description": "UN location code (LocID), generally matching the ISO 3166-1 numeric code for countries and areas. Kosovo uses UN code 412, which is not an ISO-assigned numeric country code. World is 900. See locations.csv." },
+          { "name": "iso3", "type": "string", "description": "Country/area alpha-3 code as supplied by the UN, generally ISO 3166-1; Kosovo uses the non-ISO code XKX. Empty for World and aggregates." },
           { "name": "location", "type": "string", "description": "Location name as the UN writes it (for example \"Republic of Korea\", \"Türkiye\")." },
-          { "name": "loc_type", "type": "string", "description": "UN location type: World, Geographic region, Subregion, SDG region, Development group, Income group, Special other (LLDC and SIDS subgroups) or Country/Area. Only Country/Area rows are countries; summing them gives the world." },
+          { "name": "loc_type", "type": "string", "description": "UN location type: World, Geographic region, Subregion, SDG region, Development group, Income group, Special other (LLDC and SIDS subgroups) or Country/Area. Country/Area identifies countries and areas. Their population totals do not exactly reproduce the published World and regional aggregates because Togo\u0027s figures were updated while aggregates were not; source rounding also causes small differences." },
           { "name": "year", "type": "year", "description": "Calendar year. Population and median age are on 1 July; births, deaths and net migration are totals for the year." },
           { "name": "period", "type": "string", "description": "estimate (1950-2023) or projection (2024-2100, UN medium variant). Projections are scenarios, not observations." },
           { "name": "population", "type": "integer", "description": "Total population on 1 July, persons (UN TPopulation1July, published in thousands, multiplied by 1,000 and rounded)." },
@@ -71,8 +71,8 @@
           { "name": "location", "type": "string", "description": "Location name as the UN writes it." },
           { "name": "loc_type", "type": "string", "description": "UN location type (as in population-indicators.csv)." },
           { "name": "is_aggregate", "type": "boolean", "description": "true for the world and every regional, development, income or special grouping; false for countries and areas." },
-          { "name": "iso3", "type": "string", "description": "ISO 3166-1 alpha-3 code (countries and areas only)." },
-          { "name": "iso2", "type": "string", "description": "ISO 3166-1 alpha-2 code (countries and areas only; Namibia is NA)." },
+          { "name": "iso3", "type": "string", "description": "Country/area alpha-3 code as supplied by the UN, generally ISO 3166-1; Kosovo uses the non-ISO code XKX. Empty for World and aggregates." },
+          { "name": "iso2", "type": "string", "description": "Country/area alpha-2 code as supplied by the UN, generally ISO 3166-1; Kosovo uses the non-ISO code XK. Namibia is NA. Empty for World and aggregates." },
           { "name": "sdmx_code", "type": "string", "description": "UN SDMX / M49 code as published (empty where the UN gives none)." },
           { "name": "parent_id", "type": "integer", "description": "loc_id of the location's parent in the UN hierarchy as published (for countries, their subregion; empty for the world). Some parents are UN groupings not included here." }
         ],

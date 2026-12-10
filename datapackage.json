@@ -1,7 +1,7 @@
 {
   "name": "world-population-prospects",
-  "title": "World Population Prospects: population, births, deaths, fertility, life expectancy and migration by country, 1950-2100 (UN WPP 2024)",
-  "description": "Population and its demographic components for 237 countries and areas, the world and 60 UN regional and income aggregates, every year from 1950 to 2100: total population (1 July), births, deaths, net migration, total fertility rate, life expectancy at birth and median age. Estimates 1950-2023 and the medium-variant projection 2024-2100, from the United Nations World Population Prospects 2024 (UN DESA, Population Division), with the UN's January 2026 interim correction for Togo applied.",
+  "title": "UN Population and Demographic Projections, 1950–2100",
+  "description": "Population, births, deaths, fertility, life expectancy, migration and median age by country and region from UN World Population Prospects 2024. Estimates cover 1950–2023; medium-variant projections cover 2024–2100.",
   "status": "structured",
   "collection": "demographics",
   "licenses": [

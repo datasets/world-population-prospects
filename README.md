@@ -1,3 +1,7 @@
+Population, births, deaths, fertility, life expectancy, migration and median age by country and region from UN World Population Prospects 2024. Estimates cover 1950–2023; medium-variant projections cover 2024–2100.
+
+## Coverage and sources
+
 How many people live in each country, how many are born and die each year, how many children women have, how long people live, how old the population is and the balance of immigration and emigration: every year from 1950 to 2100, for 237 countries and areas, the world and 60 UN regional and income groupings. The source is the United Nations World Population Prospects 2024 (WPP 2024), the UN's official population estimates and projections, which is the latest revision (the next is due in July 2027). Values to 2023 are UN estimates; values from 2024 are the UN's medium-variant projection, and a `period` column says which is which.
 
 ## What stands out

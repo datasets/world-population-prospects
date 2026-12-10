@@ -1,6 +1,6 @@
 {
   "name": "world-population-prospects",
-  "title": "UN Population and Demographic Projections, 1950–2100",
+  "title": "UN Population Estimates and Projections, 1950–2100",
   "description": "Population, births, deaths, fertility, life expectancy, migration and median age by country and region from UN World Population Prospects 2024. Estimates cover 1950–2023; medium-variant projections cover 2024–2100.",
   "status": "structured",
   "collection": "demographics",

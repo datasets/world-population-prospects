@@ -1,4 +1,4 @@
-Population, births, deaths, fertility, life expectancy, migration and median age by country and region from UN World Population Prospects 2024. Estimates cover 1950–2023; medium-variant projections cover 2024–2100.
+The UN expects the world's population to peak at about 10.3 billion in 2084, up from 8.2 billion in 2024, and then start to fall. Population, births, deaths, fertility, life expectancy, migration and median age for every country and region from 1950 to 2100, from the UN's World Population Prospects.
 
 ## Coverage and sources
 

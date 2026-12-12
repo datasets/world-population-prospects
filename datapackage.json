@@ -1,7 +1,7 @@
 {
   "name": "world-population-prospects",
   "title": "UN Population Estimates and Projections, 1950–2100",
-  "description": "Population, births, deaths, fertility, life expectancy, migration and median age by country and region from UN World Population Prospects 2024. Estimates cover 1950–2023; medium-variant projections cover 2024–2100.",
+  "description": "The UN expects the world's population to peak at about 10.3 billion in 2084, up from 8.2 billion in 2024, and then start to fall. Population, births, deaths, fertility, life expectancy, migration and median age for every country and region from 1950 to 2100, from the UN's World Population Prospects.",
   "status": "structured",
   "collection": "demographics",
   "licenses": [
@@ -83,28 +83,180 @@
   "views": [
     {
       "name": "world-population-chart",
-      "title": "World population, 1950-2100: UN estimates to 2023, medium-variant projection from 2024",
-      "resources": ["population-indicators"],
+      "title": "World population will peak at about 10.3 billion in 2084, the UN projects",
+      "resources": [
+        "population-indicators"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 340,
         "transform": [
-          { "filter": "datum.loc_id == 900" },
-          { "calculate": "datum.population / 1e9", "as": "billions" }
+          {
+            "filter": "datum.loc_id == 900"
+          },
+          {
+            "calculate": "datum.population / 1e9",
+            "as": "billions"
+          },
+          {
+            "calculate": "datum.period == 'estimate' ? 'UN estimate' : 'UN projection'",
+            "as": "Series"
+          }
         ],
-        "mark": { "type": "line", "strokeWidth": 2 },
-        "encoding": {
-          "x": { "field": "year", "type": "temporal", "timeUnit": "year", "axis": { "title": null } },
-          "y": { "field": "billions", "type": "quantitative", "axis": { "title": "World population, billions" } },
-          "color": { "field": "period", "type": "nominal", "title": null, "sort": ["estimate", "projection"] },
-          "tooltip": [
-            { "field": "year", "type": "temporal", "timeUnit": "year", "title": "Year" },
-            { "field": "period", "type": "nominal" },
-            { "field": "billions", "type": "quantitative", "format": ".3f", "title": "Billions" }
-          ]
-        }
-      }
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "domain": [
+                    1950,
+                    2100
+                  ],
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    12
+                  ]
+                },
+                "axis": {
+                  "title": "Billions of people"
+                }
+              },
+              "color": {
+                "field": "Series",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "UN estimate",
+                    "UN projection"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "title": null,
+                  "orient": "top-left"
+                }
+              },
+              "strokeDash": {
+                "field": "Series",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "UN estimate",
+                    "UN projection"
+                  ],
+                  "range": [
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      6,
+                      4
+                    ]
+                  ]
+                },
+                "legend": null
+              },
+              "tooltip": [
+                {
+                  "field": "year",
+                  "type": "quantitative",
+                  "format": "d",
+                  "title": "Year"
+                },
+                {
+                  "field": "Series",
+                  "type": "nominal",
+                  "title": "Series"
+                },
+                {
+                  "field": "billions",
+                  "type": "quantitative",
+                  "format": ".2f",
+                  "title": "Billions of people"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.year == 2084"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -12,
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "2084 peak: about 10.3 billion"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.year == 2024"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -14,
+              "dx": -6,
+              "align": "right",
+              "fontSize": 11,
+              "color": "#555"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative"
+              },
+              "text": {
+                "value": "2024: 8.2 billion"
+              }
+            }
+          }
+        ]
+      },
+      "description": "UN estimates to 2023 and the UN's medium-variant projection from 2024."
     }
   ]
 }

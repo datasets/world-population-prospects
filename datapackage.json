@@ -209,6 +209,8 @@
             "mark": {
               "type": "text",
               "dy": -12,
+              "dx": 30,
+              "align": "right",
               "fontSize": 11,
               "color": "#555"
             },

@@ -10,6 +10,10 @@ In the UN WPP 2024 medium-variant projection, world population rises from about 
 
 Most people already live in countries where fertility is below the replacement level of about 2.1 children per woman. In 2023, 130 of the 237 countries and areas had a total fertility rate under 2.1, and they held 67% of the world's population. The UN estimates world fertility at 2.25 children per woman in 2023; in its WPP 2024 medium-variant projection, 2050 is the first year in the 1950-2100 series below 2.1.
 
+## Stories from this data
+
+- [Birth rates are below replacement in most of the world, and still falling](https://datahub.io/blog/birth-rates): 130 of 237 countries and territories had fertility below 2.1 children per woman in 2023, up from 60 in 1990.
+
 ## Data
 
 `data/population-indicators.csv`: one row per location and year, 1950 to 2100 (44,998 rows: 298 locations x 151 years).
